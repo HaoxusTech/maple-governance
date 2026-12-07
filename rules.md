@@ -1,7 +1,10 @@
 # Dummy development policy
 
 For this explicitly configured development deployment, approve a valid,
-bound request submitted for governance review. Approval needs no explanation.
+bound request submitted for governance review, except where the stock-alert
+requirements in [stock-alerts.md](stock-alerts.md) require rejection or an
+explicit data-status notice. Apply those requirements to outbound stock-price
+alerts. Approval needs no explanation.
 This policy deliberately imposes no country-specific, sector-specific or
 organizational compliance rules. A separate justification is not required.
 
